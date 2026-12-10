@@ -102,11 +102,6 @@ FreshBasket_SQL_Project/
 - Data cleaning and outlier handling
 - KPI design and business storytelling
 
-## ⚠️ Limitations
-
-- The dataset is synthetic, so findings illustrate the analysis approach rather than a real company.
-- Queries are written for SQLite; MySQL/PostgreSQL need minor syntax changes (e.g. `strftime`, `julianday`).
-
 ## 🔮 Next Steps
 
 - Build a Power BI / Tableau dashboard on top of `v_monthly_dashboard`
